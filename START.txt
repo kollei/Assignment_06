@@ -1,0 +1,10 @@
+1. Extract the ZIP. Keep the original as the baseline.
+2. Open code/index.html in a browser, test keyboard / 5 and screenshot the result.
+3. Open a terminal in code and run: node --test tests.cjs
+   Baseline output is also included; the first version is intentionally not approved.
+4. Open https://scratch.mit.edu/projects/editor/ and use File > Load from your computer.
+   Select inventory-checker.sb3. Click the green flag, then Check stock.
+   Enter the product and quantity in the question boxes. Click Check stock again for another test.
+5. Use test-cases.json for identical tests, and record actual outcomes and times separately.
+6. Save a screenshot of the Scratch blocks and running feature.
+7. Do not claim any unrun tests as passed. The Scratch file is generated and structurally checked, not run here.

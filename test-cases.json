@@ -1,0 +1,13 @@
+[
+  {"id":"TC01","description":"Normal request","product":"keyboard","quantity":"5","expected":"Available"},
+  {"id":"TC02","description":"Exact stock","product":"keyboard","quantity":"10","expected":"Available"},
+  {"id":"TC03","description":"Above stock","product":"keyboard","quantity":"11","expected":"Insufficient stock"},
+  {"id":"TC04","description":"Zero quantity","product":"keyboard","quantity":"0","expected":"Invalid quantity"},
+  {"id":"TC05","description":"Negative quantity","product":"keyboard","quantity":"-1","expected":"Invalid quantity"},
+  {"id":"TC06","description":"Non-numeric quantity","product":"keyboard","quantity":"abc","expected":"Invalid quantity"},
+  {"id":"TC07","description":"Unknown product","product":"unknown","quantity":"5","expected":"Product not found"},
+  {"id":"TC08","description":"Repeated read-only request","product":"keyboard","quantity":"5","repeat":2,"expected":"Available"},
+  {"id":"TC09","description":"Mixed quantity input","product":"keyboard","quantity":"5abc","expected":"Invalid quantity"},
+  {"id":"TC10","description":"Case-insensitive product name","product":"KEYBOARD","quantity":"5","expected":"Available"},
+  {"id":"TC11","description":"Fractional quantity","product":"keyboard","quantity":"2.5","expected":"Invalid quantity"}
+]
